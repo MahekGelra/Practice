@@ -1,0 +1,1 @@
+select email from person Group by email having count(*)>1; 
