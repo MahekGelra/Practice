@@ -71,9 +71,9 @@ Salary table:
 | --- | --- |
 | Status | Accepted |
 | Language | MySQL |
-| Runtime | 201 ms (95.03%) |
+| Runtime | 209 ms (87.62%) |
 | Memory | 0B (100.00%) |
-| Submission ID | 2223302568 |
+| Submission ID | 2223302659 |
 
 ---
 
