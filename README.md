@@ -8,8 +8,8 @@ Archive of accepted coding challenge solutions, synced by [AlgorithmHub](https:/
 | --- | ---: |
 | LeetCode | 25 |
 | 프로그래머스 | 0 |
-| HackerRank | 26 |
-| Total | 51 |
+| HackerRank | 27 |
+| Total | 52 |
 
 ## Platforms
 
